@@ -34,6 +34,7 @@ previous race's design and −0.33 / 0.31 for static long:
 
 ```sh
 python3 main.py            # sandbox entrypoint: copies PREDICTED.json to /output
+                           # (verbatim bytes; MAKEFUN_BOT_DIR/MAKEFUN_OUTPUT_DIR override)
 CT_API_KEY=... RACE_COMMIT8=<commit8> python3 bot.py   # live race bot
 ```
 
